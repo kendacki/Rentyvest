@@ -5,10 +5,10 @@
   "scripts": {
     "sync-env": "node scripts/sync-env-local.mjs",
     "predev": "node scripts/sync-env-local.mjs",
-    "dev": "next dev",
+    "dev": "node init && next dev",
     "prebuild": "node scripts/sync-env-local.mjs",
-    "build": "next build",
-    "start": "next start",
+    "build": "node init && next build",
+    "start": "node init && next start",
     "lint": "tsc --noEmit"
   },
   "dependencies": {

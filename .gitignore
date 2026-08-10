@@ -1,6 +1,4 @@
 # Secrets and local env (single file at repo root)
-.env
-.env.local
 .env.*.local
 !.env.example
 token.txt
@@ -50,7 +48,6 @@ daml/.daml/
 Thumbs.db
 *.swp
 .idea/
-.vscode/
 
 # Logs
 npm-debug.log*
@@ -62,3 +59,7 @@ dist/
 .cache/
 *.dar
 **/tsconfig.tsbuildinfo
+branch_structure.json
+temp_auto_push.bat
+temp_interactive_push.bat
+config.bat
